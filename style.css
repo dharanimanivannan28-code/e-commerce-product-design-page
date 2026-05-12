@@ -6,9 +6,11 @@
     background-color: black;
     color:white;
     width:100%;
-    padding:30px;
+    padding:20px;
 }
-h1,ul,li{
+nav h1,
+nav ul,
+nav li{
     display:inline;
     padding:20px;
 }
@@ -35,7 +37,7 @@ ul{
 .image:hover{
     transform:scale(1.05);
 }
-.header{
+.product-details{
      max-width:450px;
 }
 .header h1{
