@@ -34,8 +34,8 @@ ul{
 }
 
 .image{
-    width:350px;
-    max-width:90%;
+    width:300px;
+    max-width:50%;
     border-radius:20px;
     box-shadow:0 0 20px rgba(0,0,0,0.2);
 }
