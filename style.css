@@ -18,7 +18,7 @@ li:hover{
     color:orange;
 }
 ul{
-    margin-left:  60%;
+    margin-left: 40%;
 }
 .container{
   display:flex;
@@ -40,9 +40,10 @@ ul{
 .product-details{
      max-width:450px;
 }
-.header h1{
+.product-details h2{
   font-size:40px;
   margin-bottom:20px;
+  display:block;
 }
 .rating{
     font-size:22px;
