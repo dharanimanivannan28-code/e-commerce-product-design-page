@@ -10,6 +10,7 @@
 }
 h1,ul,li{
     display:inline;
+    padding:20px;
 }
 ul{
     margin-left:  60%;
