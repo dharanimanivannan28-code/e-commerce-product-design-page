@@ -1,0 +1,12 @@
+nav{
+    background-color: black;
+    color:white;
+    width:100%;
+    padding:30px;
+}
+h1,ul,li{
+    display:inline;
+}
+ul{
+    margin-left:  60%;
+}
